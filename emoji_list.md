@@ -2,7 +2,7 @@
 
 **🎈总表情数：432**
 
-> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：2026-11-17 21:44:02
+> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：2026-11-18 00:03:06
 
 以下为表情的关键词、所需参数等信息及表情预览
 
@@ -348,7 +348,7 @@
 337. [nailoong_hug (奶龙抱)](#nailoong_hug)
 338. [nailoong_kiss (奶龙吻)](#nailoong_kiss)
 339. [nailoong_nestle (奶龙依偎)](#nailoong_nestle)
-340. [nailoong_scratchead (奶龙挠头)](#nailoong_scratchead)
+340. [nailoong_scratchead (奶龙挠痒痒/挠痒痒)](#nailoong_scratchead)
 341. [nailoong_sidestep (闪身步/奶龙闪身步)](#nailoong_sidestep)
 342. [nailoong_smile (奶龙笑)](#nailoong_smile)
 343. [nailoong_snuggle (奶龙贴贴)](#nailoong_snuggle)
@@ -3908,7 +3908,7 @@
 
 ## nailoong_scratchead
 
-- 关键词：`奶龙挠头`
+- 关键词：`奶龙挠痒痒`、`挠痒痒`
 - 需要图片数目：`1`
 - 需要文字数目：`0`
 - 预览：（点击图片查看原图）

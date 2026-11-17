@@ -2,7 +2,7 @@
 
 **🎈总表情数：432**
 
-> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：2026-11-17 21:46:20
+> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：2026-11-18 00:05:45
 
 
 <table>
@@ -22,7 +22,7 @@
 <tr>
 <td align="center">1</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/meme_emoji/main/emoji/nailoong_scratchead/images/1.png" width="50"></td>
-<td>奶龙挠头</td>
+<td>奶龙挠痒痒<br/>挠痒痒</td>
 <td align="center">1</td>
 <td align="center">&nbsp;</td>
 <td>&nbsp;</td>
